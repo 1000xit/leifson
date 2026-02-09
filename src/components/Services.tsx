@@ -52,6 +52,7 @@ const ServiceCard: React.FC<ServiceCardProps> = ({
   exploreButtonTextColorClass,
   index 
 }) => {
+  const [isHovered, setIsHovered] = useState(false);
   const router = useRouter();
 
   const handleNavigateToContact = () => {
